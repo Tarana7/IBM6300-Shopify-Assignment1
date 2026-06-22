@@ -84,3 +84,14 @@ Shopify could support the CPP Farm Store by providing an easy-to-manage online s
 
 -   Shopify can support local retailers such as the CPP Farm Store through digital commerce and omnichannel retailing.
 :::
+
+
+# Appendix
+
+## GitHub Page
+
+https://tarana7.github.io/IBM6300-Shopify-Assignment1/
+
+## GitHub Repository
+
+https://github.com/Tarana7/IBM6300-Shopify-Assignment1
