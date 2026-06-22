@@ -1,0 +1,86 @@
+---
+title: "IBM6300-Shopify-Assignment1"
+author: "Tim Arana"
+date: "today"
+format:
+  html:
+    toc: true
+    toc-depth: 4
+    number-sections: true
+    code-link: true
+    code-tools: true
+    embed-resources: true
+editor: visual
+execute:
+  freeze: auto
+---
+
+# **Introduction**
+
+Shopify is one of the world’s leading e-commerce platforms and is widely used by businesses to manage products, customers, orders, marketing activities, and online storefronts. The purpose of this assignment was to become familiar with Shopify through Shopify Academy learning materials and hands-on exploration of the Shopify Admin environment. Through these activities, I developed a better understanding of how Shopify supports online retailing and digital commerce.
+
+# **Evidence of Shopify Learning Completion**
+
+![Shopify Academy Completion](shopify-learning-1.png)
+
+![Shopify Admin Guided Tour Completion](shopify-learning-2.png)
+
+I completed multiple Shopify Academy learning modules, including:
+
+-   Introduction to Shopify
+
+-   Navigating the Shopify Admin
+
+-   Developing on Shopify
+
+-   Shopify Admin Guided Tour
+
+These modules introduced Shopify’s platform, administrative tools, store management functions, and development environment. Completing the lessons helped me understand how Shopify supports online retail operations and e-commerce businesses.
+
+# **Shopify Admin Exploration Screenshot**
+
+![Shopify Admin Dashboard](shopify-admin.png)
+
+The Shopify Admin dashboard serves as the central control center for managing an online store. Through the admin interface, merchants can manage products, customers, orders, analytics, marketing activities, and store content. Exploring the Shopify Admin provided valuable insight into how retailers manage day-to-day e-commerce operations.
+
+# **Feature Reflection**
+
+## **Products**
+
+The Products feature allows retailers to create, edit, and manage merchandise sold through the online store. Product records include descriptions, images, pricing, inventory levels, and variants. This feature is essential because it serves as the foundation of the customer shopping experience.
+
+## **Orders**
+
+The Orders section allows retailers to monitor purchases, process refunds, manage fulfillment, and track customer transactions. This feature helps businesses efficiently manage sales activity and customer purchases.
+
+## **Customers**
+
+The Customers feature stores customer information and purchase history. Retailers can use this information to better understand customer behavior, improve service quality, and support customer retention strategies.
+
+## **Analytics**
+
+Shopify Analytics provides performance metrics related to sales, website traffic, customer behavior, and conversion performance. These reports support data-driven decision-making and help businesses evaluate store performance.
+
+## **Discounts**
+
+The Discounts feature allows retailers to create promotional offers, coupon codes, and special pricing campaigns. Discounts can help increase customer engagement, attract new customers, and support marketing initiatives.
+
+# **CPP Farm Store Application Reflection**
+
+Shopify could support the CPP Farm Store by providing an easy-to-manage online storefront for farm products, merchandise, and seasonal offerings. Customers could browse products, place orders, and complete transactions online. Shopify’s analytics tools would help the Farm Store understand customer purchasing behavior, monitor product performance, and evaluate marketing effectiveness. In addition, Shopify could support omnichannel retailing by integrating online and in-store shopping experiences while providing tools for promotions, customer management, and inventory tracking.
+
+# **Key Takeaways**
+
+::: callout-tip
+## **Important Lessons Learned**
+
+-   Shopify provides a complete platform for managing online retail operations.
+
+-   Products, orders, customers, analytics, and discounts are core features of successful e-commerce management.
+
+-   Shopify Admin centralizes store operations into a single dashboard.
+
+-   Analytics help retailers make informed business decisions.
+
+-   Shopify can support local retailers such as the CPP Farm Store through digital commerce and omnichannel retailing.
+:::
